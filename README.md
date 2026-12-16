@@ -8,7 +8,7 @@ I enjoy understanding requirements, designing test scenarios, exploring edge cas
 
 ---
 
-### 🎯 What I Do
+## 🎯 What I Do
 
 - Manual Software Testing
 - API Testing
@@ -17,7 +17,7 @@ I enjoy understanding requirements, designing test scenarios, exploring edge cas
 - RTL Design Verification
 - Functional Verification using SystemVerilog and UVM
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 **Programming Languages**
 
@@ -39,17 +39,13 @@ MySQL · SQLite
 
 Git · GitHub · Jira · Postman · QuestaSim · VS Code
 
----
-
-### 🎓 Education
+## 🎓 Education
 
 **B.Sc. in Computer & Systems Engineering**
 
 Ain Shams University
 
----
-
-### 📫 Connect With Me
+## 📫 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/toqa-gamal)
 - [Portfolio](https://toqa-gamal.github.io/toqa-gamal-portfolio)
@@ -58,6 +54,4 @@ Ain Shams University
 
 ---
 
-<p align="center">
-  <i>⭐ Thanks for visiting my profile!</i>
-</p>
+⭐ Thanks for visiting my profile!
