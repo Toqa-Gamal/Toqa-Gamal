@@ -1,8 +1,7 @@
-
-# 👋 Hi there, I'm Toqa Gamal
 <p align="center">
   <img src="toqa-github-banner.png" width="100%" alt="Toqa Gamal - Software Tester">
 </p>
+# 👋 Hi there, I'm Toqa Gamal
 
 ### Software Tester | QA Engineer | Computer & Systems Engineering
 
